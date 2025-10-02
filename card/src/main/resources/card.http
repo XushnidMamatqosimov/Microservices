@@ -1,0 +1,13 @@
+### Create card
+POST localhost:8082/api/v1/card
+Content-Type: application/json
+
+{
+  "phoneNumber": "998995546253",
+  "amount": 12000,
+  "ownerId": "5a2c8d9c-272b-4c5a-9d9a-92c6ddbeff9c"
+}
+
+### Get card list by phoneNumber
+GET localhost:8082/api/v1/card/phone/998910171231
+correlation-id: "asdasdas"
